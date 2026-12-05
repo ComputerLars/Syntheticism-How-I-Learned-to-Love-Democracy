@@ -10,6 +10,6 @@ In the opening lecture, recording-time anchors locate corresponding passages rat
 
 Recording 1 contains the opening, lecture and discussion with Jan Bäcklund. Recording 2 contains the discussions with Sine Nørholm Just and Jussi Parikka and the closing remarks. Timestamps restart for recording 2. The first video begins at source time 00:12:46; audio timestamps retain the original time axis.
 
-Article links and numbered references are editorial additions. References use printed folios; the corresponding PDF page is one higher. Word and Markdown contain the same reading text.
+Article links and numbered references are editorial additions. References use printed folios; the OpenBooks PDF page is two higher. The published edition is Aarhus University / OpenBooks, 30 November 2026, DOI: https://doi.org/10.7146/au.694. Word and Markdown contain the same reading text.
 
 [Read and listen](https://computerlars.github.io/Syntheticism-How-I-Learned-to-Love-Democracy/) · [Markdown](../transcript/defence-transcript.md) · [Word](../transcript/Syntheticism-Defence-21-September-2026-Reading-Edition.docx) · [Textual corrections](transcript-corrections.json)

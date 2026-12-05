@@ -4,31 +4,33 @@
 
 **[Read and listen · public defence](https://computerlars.github.io/Syntheticism-How-I-Learned-to-Love-Democracy/)**
 
-Slides and reading transcript of the public PhD defence on **21 September 2026**. The PhD degree was awarded on **6 October 2026**.
+The published dissertation, slides and reading transcript of the public PhD defence on **21 September 2026**. The PhD degree was awarded on **6 October 2026**.
 
 [ORCID 0009-0003-1523-1987](https://orcid.org/0009-0003-1523-1987) · [Aarhus University profile](https://www.au.dk/en/show/person/abs%40cc.au.dk)
+
+Published by **Aarhus University / OpenBooks**, **30 November 2026**. [Published edition](https://doi.org/10.7146/au.694) · DOI **10.7146/au.694** · ISBN **978-87-7507-606-2**.
 
 ## Chapter overview
 
 | Part | Extended synthesis | Printed page |
 | :--- | :--- | ---: |
-| N | Syntheticism as a Trajectory of Response | 7 |
-| I | RQ1: The Synthetic Party after Syntheticism | 40 |
-| II | RQ2: From Synthetic Summits to Synthetic Politics | 63 |
-| III | RQ3: Democracy as Technosocial Sculpture | 81 |
-| IV | Reorientation, Or: How I Learned to Stop Worrying and Love Democracy | 110 |
+| N | Syntheticism as a Trajectory of Response | [7](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=9) |
+| I | RQ1: The Synthetic Party after Syntheticism | [40](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=42) |
+| II | RQ2: From Synthetic Summits to Synthetic Politics | [63](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=65) |
+| III | RQ3: Democracy as Technosocial Sculpture | [81](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=83) |
+| IV | Reorientation, Or: How I Learned to Stop Worrying and Love Democracy | [110](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=112) |
 
 | Article | Title in the contents | Authors | Printed page |
 | ---: | :--- | :--- | ---: |
-| 1 | *The Synthetic Party & Leader Lars* | Asker Bryld Staunæs & Computer Lars | 135 |
-| 2 | *A Model for Proustian Decay* | Asker Bryld Staunæs & Computer Lars | 157 |
-| 3 | *Isaac Asimov’s Incubation of Political AI* | Asker Bryld Staunæs | 180 |
-| 4 | *Deep Faking in a Flat Reality?* | Asker Bryld Staunæs & Maja Bak Herrie | 207 |
-| 5 | *Scripting the Spectacle* | Asker Bryld Staunæs | 235 |
-| 6 | *Synthetic Chamber* | Michal Malý & Asker Bryld Staunæs | 268 |
-| 7 | *Democracy as a Governance Algorithm* | Asker Bryld Staunæs | 296 |
+| 1 | *The Synthetic Party & Leader Lars* | Asker Bryld Staunæs & Computer Lars | [135](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=137) |
+| 2 | *A Model for Proustian Decay* | Asker Bryld Staunæs & Computer Lars | [157](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=159) |
+| 3 | *Isaac Asimov’s Incubation of Political AI* | Asker Bryld Staunæs | [180](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=182) |
+| 4 | *Deep Faking in a Flat Reality?* | Asker Bryld Staunæs & Maja Bak Herrie | [207](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=209) |
+| 5 | *Scripting the Spectacle* | Asker Bryld Staunæs | [235](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=237) |
+| 6 | *Synthetic Chamber* | Michal Malý & Asker Bryld Staunæs | [268](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=270) |
+| 7 | *Democracy as a Governance Algorithm* | Asker Bryld Staunæs | [296](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=298) |
 
-Appendices begin on p. **326**; the English abstract occupies pp. **327–330**, and the Danish resumé pp. **331–334**. Page numbers throughout this overview refer to the printed folios. The PDF has 336 pages; its viewer page number is one higher than the printed folio.
+Appendices begin on p. **326**; the English abstract occupies pp. **327–330**, and the Danish resumé pp. **331–334**. Page numbers throughout this overview refer to the printed folios. The OpenBooks PDF has 337 pages; its viewer page number is two higher than the printed folio.
 
 [Full contents](documentation/contents.md) · [English abstract](#english-abstract) · [Dansk resumé](#dansk-resumé) · [Defence and degree](#defence-and-degree) · [Funding](#funding)
 
@@ -36,6 +38,7 @@ Appendices begin on p. **326**; the English abstract occupies pp. **327–330**,
 
 | Material | File |
 | :--- | :--- |
+| Published dissertation, PDF | [Read or download](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf) · [OpenBooks edition](https://doi.org/10.7146/au.694) |
 | Defence book, PDF | [Transcript, photographs, slides and references](transcript/Syntheticism-Defence-Reading-Edition.pdf) |
 | Defence slides, 21 September 2026, including the speaker notes used on the day | [PowerPoint](defence/Syntheticism-Defence-21-September-2026.pptx) |
 | Recordings of the defence | [Video and audio](https://github.com/ComputerLars/Syntheticism-How-I-Learned-to-Love-Democracy/releases/tag/defence-recordings-20260921) |
@@ -70,13 +73,15 @@ The PhD research was supported by **Novo Nordisk Fonden / the Novo Nordisk Found
 
 ## Citation
 
-Staunæs, Asker Bryld. 2026. *Syntheticism: How I Learned to Love Democracy*. PhD dissertation in artistic research, Aarhus University.
+Staunæs, Asker Bryld. 2026. *Syntheticism: How I Learned to Love Democracy*. PhD dissertation in artistic research. Aarhus University / OpenBooks. https://doi.org/10.7146/au.694.
 
 For the defence transcript or slides, identify the material and the event date, **21 September 2026**. [CITATION.cff](CITATION.cff) · [Bibliographic and event metadata](metadata.json).
 
 ## Licence
 
-Copyright © 2026 Asker Bryld Staunæs. His original text is available under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Published articles, co-authored contributions, third-party images and media, and other speakers’ contributions retain their existing rights and credits. See [rights and reuse](documentation/rights.md) and the [full licence](LICENSE).
+The published dissertation PDF is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), with exceptions for Article 3 and separately licensed images, as specified in its colophon.
+
+Copyright © 2026 Asker Bryld Staunæs. His original repository documentation, lecture text and defence transcript contributions remain available under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Published articles, co-authored contributions, third-party images and media, and other speakers’ contributions retain their existing rights and credits. See [rights and reuse](documentation/rights.md) and the [full licence](LICENSE).
 
 ## Related works and documentation
 

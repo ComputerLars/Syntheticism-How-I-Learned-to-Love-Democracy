@@ -12,7 +12,7 @@ def rich(*parts):return [clean(p)if isinstance(p,str)else p for p in parts]
 class Book:
  def __init__(self,root,mode,title,subtitle,author,event,site,cover_title,cover_subtitle,cover_label,imprint):
   self.root=Path(root);self.work=self.root/'.book-build';self.work.mkdir(exist_ok=True)
-  self.data=dict(mode=mode,title=title,subtitle=subtitle,author=author,event=event,site=site,language='da'if mode=='summa'else'en',edition='Læseudgave · oktober 2026'if mode=='summa'else'Reading edition · October 2026',imprint=imprint,blocks=[])
+  self.data=dict(mode=mode,title=title,subtitle=subtitle,author=author,event=event,site=site,language='da'if mode=='summa'else'en',edition='Læseudgave · oktober 2026'if mode=='summa'else'Reading edition · December 2026',imprint=imprint,blocks=[])
   self.data.update({'cover-title':cover_title,'cover-subtitle':cover_subtitle,'cover-label':cover_label,'cover-image':None});self.images=0
  def add(self,kind,**values):self.data['blocks'].append(dict(kind=kind,**values))
  def chapter(self,title,id,subtitle=''):self.add('chapter',title=title,id=id,subtitle=subtitle)

@@ -2,16 +2,29 @@
 
 Copyright © 2026 Asker Bryld Staunæs.
 
-Asker Bryld Staunæs’ original text in this repository is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0), except where another rights notice applies. This includes his extended dissertation synthesis and abstracts, original repository documentation, and his own lecture text and contributions to the defence transcript.
+## Published dissertation
 
-The licence permits copying, redistribution and adaptation, including commercial reuse, with appropriate attribution, a link to the licence and an indication of changes. Suggested attribution: Asker Bryld Staunæs, *Syntheticism: How I Learned to Love Democracy*, Aarhus University, 2026, https://github.com/ComputerLars/Syntheticism, CC BY 4.0.
+The dissertation PDF is the unchanged edition published by Aarhus University / OpenBooks on 30 November 2026. DOI: [10.7146/au.694](https://doi.org/10.7146/au.694). ISBN: 978-87-7507-606-2.
 
-## Material with separate rights
+Its colophon specifies **Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International (CC BY-NC-SA 4.0)** for rights held by the author. Article 3, “Isaac Asimov’s Incubation of Political AI: An Immanent Critique?”, is reproduced with permission from Routledge and is excluded from that licence, as are images reproduced under separate licences. The PDF’s own notices govern its reuse.
 
-The dissertation is an article-based work containing published papers, co-authored contributions, quotations and reproduced material. The repository licence does not replace the licences or publication agreements applicable to those papers and contributions. Their existing notices and credits govern reuse.
+Suggested citation: Staunæs, Asker Bryld. 2026. *Syntheticism: How I Learned to Love Democracy*. Aarhus University. https://doi.org/10.7146/au.694.
 
-Photographs, illustrations, screenshots, film and audio excerpts, artworks by others, and contributions by other speakers in the defence transcript are not relicensed by this notice. Consult the corresponding credits, rights notices or rights holders. Public-domain material and uses permitted by statutory exceptions remain governed by their existing status.
+[OpenBooks publication](https://openbooks.kb.dk/au/catalog/book/694) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-The PDF, PowerPoint and author-edited Word transcript are preserved as deposited. This repository notice records the licensing decision of 17 October 2026; it does not alter the historical documents or their internal credits.
+## Newspaper images
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Full licence text](../LICENSE).
+The newspaper images in the defence slides and illustrated reading edition follow the credits and reproduction notices in the published dissertation:
+
+- **Kristeligt Dagblad**, 20 December 2022, Jeppe Krogsgaard Christensen, “Proust skal læses af lyst – ikke af pligt”. Photograph: James Brooks/AFP, licensed through Ritzau Scanpix. Article excerpt reproduced with permission of Kristeligt Dagblad and Jeppe Krogsgaard Christensen. See Figure N.4, printed p. 31; defence slide 25. The book photograph also appears on slides 26–27.
+- **The Guardian**, 23 February 2024, Jonathan Yerushalmy, “AI deepfakes come of age as billions prepare to vote in a bumper year of elections”. Composite credited to AFP/Getty/AP. AFP photograph by James Brooks, licensed through Ritzau Scanpix. The publication reproduces the composite for purposes of criticism and analysis (Directive 2001/29/EC, Art. 5(3)(d)). See Figure N.3, printed p. 27, and Figures 4.1–4.2, pp. 209–210; defence slides 28–29.
+
+These images are not relicensed under either Creative Commons notice on this repository. Their rights holders and reproduction notices remain applicable.
+
+## Repository and defence text
+
+Asker Bryld Staunæs’ original repository documentation, lecture text and contributions to the defence transcript remain licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**, except where another notice applies. The repository licence does not replace the licence of the published OpenBooks PDF or the rights applicable to published papers, co-authored contributions and third-party material.
+
+Photographs, illustrations, screenshots, film and audio excerpts, artworks by others, and contributions by other speakers retain their separate rights. Consult the corresponding credits or rights holders.
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Full repository licence](../LICENSE).

@@ -8,8 +8,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 291,
-      "sha256": "00ffb7211a3c1c344cf32c86b9c9c5b521fee8ae070196a2eac8d9e704fd5c8d"
+      "bytes": 178,
+      "sha256": "bd1ab2376744999908b6df753df334830317c1cceec4c35de38bf962040444ff"
     },
     {
       "path": ".nojekyll",
@@ -18,8 +18,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1064,
-      "sha256": "2edecceb1071eccfba2a7af6cfc95294b19b779cbae828e470cf62e9c1d6ccde"
+      "bytes": 1053,
+      "sha256": "4418a0087ecdaed17f7ae1b525d59a04e5dc27c49c7d94e8f7afdd3f091c74a1"
     },
     {
       "path": "LICENSE",
@@ -28,8 +28,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 30248,
-      "sha256": "72248bd361883257702313b2e80dcb372ef824b177ad7902f9d062ffee9d8b90"
+      "bytes": 31852,
+      "sha256": "2ee25447d80a9917653808a7a58923a2176dc7760680f167248578e47ffab3b2"
     },
     {
       "path": "assets/defence-poster.jpg",
@@ -38,8 +38,8 @@
     },
     {
       "path": "assets/defence.json",
-      "bytes": 30131,
-      "sha256": "124ec2ea4761c91b14572a0175561b664aa6cc2a14eef5db0afd7c971b856bbe"
+      "bytes": 30020,
+      "sha256": "7235ab1974724855c2e7102f37f2a77f2b669fb3a1de8049fd0d138092cb23cd"
     },
     {
       "path": "assets/fonts/DejaVu-LICENSE.txt",
@@ -258,8 +258,8 @@
     },
     {
       "path": "assets/slides/slide-25.jpg",
-      "bytes": 216231,
-      "sha256": "8df6f4fb2d031f324d6341d9527e6394dc9b96a1143ee622910d955fc7152b8a"
+      "bytes": 281904,
+      "sha256": "529203bfb841d7cdfd1bf5e8396685c8bc3264228c89ea7b70bbffd3669e7f37"
     },
     {
       "path": "assets/slides/slide-26.jpg",
@@ -273,13 +273,13 @@
     },
     {
       "path": "assets/slides/slide-28.jpg",
-      "bytes": 159178,
-      "sha256": "07719ca0d5742a43c5b19a028644c2bd3f20f6155b7d22102318c313bd037ecc"
+      "bytes": 263513,
+      "sha256": "ac3808048a3bf55aa5fb61488358571fcb70caf755ad268fed0976a6f5681c14"
     },
     {
       "path": "assets/slides/slide-29.jpg",
-      "bytes": 152929,
-      "sha256": "1ab58f58561f68bf2d1b9a3d378c32f049e6374ec38cdf5be08b6d68f341d6fb"
+      "bytes": 251220,
+      "sha256": "1a39a30e089056ec3497f4d626989b0a53b2486487d4cb890afd8f77a3f5b8af"
     },
     {
       "path": "assets/slides/slide-30.jpg",
@@ -418,20 +418,25 @@
     },
     {
       "path": "defence/Syntheticism-Defence-21-September-2026.pdf",
-      "bytes": 11746590,
-      "sha256": "e1a70d6ca342a6fc8e23593bd1bbb8ede29f935a548488cf52b107eb8299644b"
+      "bytes": 12296493,
+      "sha256": "4b53641fbc4424a29360c3132b9cfffd4e475d2d1b29d28f1fd1a687d5b30066"
     },
     {
       "path": "defence/Syntheticism-Defence-21-September-2026.pptx",
       "description": "Defence slides with the speaker notes used for the defence",
       "date": "2026-09-21",
-      "bytes": 59843417,
-      "sha256": "2bdcc60980e9c348469608b92b568bced164d1ffa2f80717117e519cac7705a1"
+      "bytes": 61219707,
+      "sha256": "0b7eea769e2ada640a2f1f65b1c0082d5d7a65cac1bb81835975d98d7aac275f"
+    },
+    {
+      "path": "dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf",
+      "bytes": 10553407,
+      "sha256": "b4807038e03deee13394934c6ee8c74c0c82745424ef0f2e57832cc5e58ad446"
     },
     {
       "path": "documentation/article-publications.json",
-      "bytes": 950,
-      "sha256": "4726d1ab7185655fb43ca16f85c0d170dd2561e41c752c5bb230554498072378"
+      "bytes": 972,
+      "sha256": "5d75e81b2e5b2405e4153df84d54f2dde8547315095166d2535df4f3f5cb0b09"
     },
     {
       "path": "documentation/contents.md",
@@ -450,18 +455,18 @@
     },
     {
       "path": "documentation/public-edition.json",
-      "bytes": 276,
-      "sha256": "9bbaca190425374716501b9ae91abe0ab653cafabc60f71bbf616500ea4c1ede"
+      "bytes": 1154,
+      "sha256": "54ccaa21b1f4be847f88e9d65f415cc6d235a40322b74d6493cf6819d70d0f58"
     },
     {
       "path": "documentation/rights.md",
-      "bytes": 1795,
-      "sha256": "6ae90af6a964724a6bf933d8d58931098d189b2a0fcd100723c58753639f3a0b"
+      "bytes": 2920,
+      "sha256": "4a3a7cd8182822f8932742a104d65778d7debb9af8599678ac958d4ccf2020ed"
     },
     {
       "path": "documentation/slide-posters.json",
       "bytes": 6803,
-      "sha256": "6757c81d521028f490f7932225731ace067efdf92ecd115fb3288b8abdf9b8d5"
+      "sha256": "946e2721e8de7a717d2af05086866d0f5676c45f25cd58560d6726182dc3eae7"
     },
     {
       "path": "documentation/transcript-corrections.json",
@@ -470,8 +475,8 @@
     },
     {
       "path": "documentation/transcript-editorial.md",
-      "bytes": 2027,
-      "sha256": "d9389e6cddcf522622b194b2c8fad67f1ad03abf94d60e47e5e7e15647c978f5"
+      "bytes": 2134,
+      "sha256": "a97f6e4b7a23a105af78c71343ff5e32b2257d5b519e173e91c8047af19ad681"
     },
     {
       "path": "documentation/typography.md",
@@ -480,13 +485,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 230708,
-      "sha256": "76077b9f377f932b2455790c81c1d4566254ceaf2ff4bf7a4a82a92429ae98ab"
+      "bytes": 239944,
+      "sha256": "820cce93f4153a5ec8e53acd7e028fb8707ea8c199bd04359dd4ccbd09b1ac9b"
     },
     {
       "path": "metadata.json",
-      "bytes": 5140,
-      "sha256": "a49e0638d080a73eb09620e0a86d59dcff73db7070fad775ee668b51a976fe9f"
+      "bytes": 6046,
+      "sha256": "5173d59805200837c852a84c0c638a9cadfa622fc507b39bd54619493fc11f98"
     },
     {
       "path": "scripts/README.md",
@@ -500,13 +505,13 @@
     },
     {
       "path": "scripts/build_book_pdf.py",
-      "bytes": 5903,
-      "sha256": "48522ad89f8d6e33ac6ad2c22139e2458d172bbf2c4e0adce7bbaf13339a3126"
+      "bytes": 6569,
+      "sha256": "811bbed1bc72de1de92f633c1586cb0e77eaecdaf68a43ec627dbd73e959d929"
     },
     {
       "path": "scripts/build_defence_page.py",
-      "bytes": 13271,
-      "sha256": "8a15dcc6193ac7cb6d9505dbfbf0f6a8266436dcdfc5397bdeba5bec7ce9f783"
+      "bytes": 14133,
+      "sha256": "f9eeb4b0e3af08276803ff8c2fd640cd54117d6385fbbbccf48bb153e7e44d93"
     },
     {
       "path": "scripts/build_slide_posters.py",
@@ -515,13 +520,13 @@
     },
     {
       "path": "scripts/check_transcript.py",
-      "bytes": 6590,
-      "sha256": "00d34ada6b178d846ae417a4ff9f8d0f3e195373587894cd9deb4eb26eb85e66"
+      "bytes": 6745,
+      "sha256": "94c3097564bfceb4659abd6e1bb40659f4db35ae6c445da77772c82d053cb847"
     },
     {
       "path": "scripts/edit_transcript.py",
-      "bytes": 18141,
-      "sha256": "2ae7f0e56f7d3164ba555390564421acd8a76eb539f12ecacf5b88081897662e"
+      "bytes": 18248,
+      "sha256": "184b613dd094eb77f2480bf9a555a95c2ecea05d502858e8dd08b461a39ce38e"
     },
     {
       "path": "scripts/lecture_layout.py",
@@ -530,8 +535,8 @@
     },
     {
       "path": "scripts/refresh_manifest.py",
-      "bytes": 990,
-      "sha256": "0aaec76472e3e5ea6851c02ec235ace97a62bf94aaf07622be74b8875d5d15eb"
+      "bytes": 1053,
+      "sha256": "e63eb9ce80b46d815abf8a3136c23a6d409ae31bfb4c94392fb309e249d06198"
     },
     {
       "path": "scripts/requirements-pdf.txt",
@@ -540,8 +545,8 @@
     },
     {
       "path": "scripts/typst_book.py",
-      "bytes": 4750,
-      "sha256": "f645ce6423ea339a33f65016e9ca1ace8f085f0e00a5561b2a99e2e2fb2ca0ae"
+      "bytes": 4751,
+      "sha256": "4998e2f5c9dbba4446a179a0a5d8a5b2fddb0020b19cf24aec4f970500eb1a2f"
     },
     {
       "path": "seek-controls.css",
@@ -556,24 +561,24 @@
     {
       "path": "transcript/Syntheticism-Defence-21-September-2026-Reading-Edition.docx",
       "description": "Author-edited reading edition with linked article and passage references",
-      "date": "2026-10-19",
-      "bytes": 75762,
-      "sha256": "f58e8a619af8c75a2f24e453e11419437444070afab5e0f4e5cbd70d27b18478"
+      "date": "2026-12-05",
+      "bytes": 76948,
+      "sha256": "a09f7070e642a46ff4b54a59d91c1658b786e83d5cbd0c95c912987099b7edda"
     },
     {
       "path": "transcript/Syntheticism-Defence-Reading-Edition.pdf",
-      "bytes": 10654762,
-      "sha256": "dc7a6f834e47c08dbeca92dab4db98f1b798780d66be0403c5077b084d049845"
+      "bytes": 10848577,
+      "sha256": "5ec85704bf7c94c6e8b4682ff6bd184c566943ac8d58cdc3ef9bab77d9de5c5c"
     },
     {
       "path": "transcript/defence-transcript.md",
-      "bytes": 126480,
-      "sha256": "f0f0839f60cf7b753f83ec8e5e674f24ff102c350d4a5109ce4d9a744b44725f"
+      "bytes": 134286,
+      "sha256": "2b22b12716ebb360ec490d41d120bbbbe583d49f2ae2f02550ea46d3406f8566"
     },
     {
       "path": "transcript/navigation.json",
-      "bytes": 37202,
-      "sha256": "d3835bc363daef30547f5fbaa874e56d976f87ac388eaccaf0597d44ac3c84db"
+      "bytes": 38282,
+      "sha256": "4ed5663b31b5dbc54eb39dc1ef36f1628b2dc48a979d8cb6fc27d5214fb14cfa"
     }
   ]
 }

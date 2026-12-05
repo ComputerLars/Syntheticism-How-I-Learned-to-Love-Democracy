@@ -19,7 +19,8 @@ BASE='8f1a8ed61664f3ce379f77b01353d3bcef12375a'
 DOC='transcript/Syntheticism-Defence-21-September-2026-Reading-Edition.docx'
 TITLE='Syntheticism: How I Learned to Love Democracy'
 PDF='https://computerlars.github.io/Syntheticism-How-I-Learned-to-Love-Democracy/dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf'
-DATE='2026-10-21'
+DATE='2026-12-05'
+OFFSET=json.loads((ROOT/'metadata.json').read_text())['dissertation']['printed_page_offset']
 ARTICLES=[
  (1,'The Synthetic Party & Leader Lars: On Algorithmic Representation within Political Democracy','Asker Bryld Staunæs & Computer Lars',135,155),
  (2,'A Model for Proustian Decay: Estimating the Value of Intelligence in the Age of Unreason','Asker Bryld Staunæs & Computer Lars',157,177),
@@ -62,7 +63,7 @@ NOTE_MAP={key:(i,text,pages)for i,(key,text,pages)in enumerate(NOTES,1)}
 def source(path):
  return subprocess.check_output(['git','show',BASE+':'+path],cwd=ROOT)
 
-def page_url(n):return PDF+'#page='+str(n+1)if json.loads((ROOT/'metadata.json').read_text())['dissertation'].get('publicly_available',True)else'#references'
+def page_url(n):return PDF+'#page='+str(n+OFFSET)if json.loads((ROOT/'metadata.json').read_text())['dissertation'].get('publicly_available',True)else'#references'
 def unbroken_range(text):return re.sub(r'(?<=\d)–(?=\d)','\u2060–\u2060',text)
 
 CORRECTIONS=json.loads((ROOT/'documentation/transcript-corrections.json').read_text())
@@ -93,7 +94,7 @@ def spans(text):
    out.append((a,b,page_url(article[3]),f'Article {n}: {article[1]}; printed pp. {article[3]}–{article[4]}'))
  for i,word in enumerate(['first','second','third','fourth','fifth','sixth','seventh'],1):
   for m in re.finditer(r'\b'+word+r' (?:research )?article\b',text,re.I):out.append((m.start(),m.end(),page_url(BY_NUMBER[i][3]),'Article '+str(i)))
- for m in re.finditer(r'\bpage (29|54)\b',text):out.append((m.start(),m.end(),page_url(int(m[1])),f'Printed p. {m[1]}; PDF page {int(m[1])+1}'))
+ for m in re.finditer(r'\bpage (29|54)\b',text):out.append((m.start(),m.end(),page_url(int(m[1])),f'Printed p. {m[1]}; PDF page {int(m[1])+OFFSET}'))
  for m in re.finditer(r'\bresearch question ([123])\b',text,re.I):out.append((m.start(),m.end(),page_url({1:40,2:63,3:81}[int(m[1])]),'Extended synthesis · RQ'+m[1]))
  return sorted(out)
 
@@ -186,7 +187,7 @@ def build():
     doc.add_paragraph('Public defence · 21 September 2026 · Aarhus University\nReading edition','Subtitle');md.append('*Public defence · 21 September 2026 · Aarhus University · Reading edition*')
    elif index==2:
     p=doc.add_paragraph('Asker Bryld Staunæs\nKasernen, Lille Sal, Aarhus')
-    note='The opening lecture follows the author’s defence script; its timestamps locate corresponding recorded passages. The discussions are edited from the recordings. Timestamps restart for recording 2. References use printed folios; the PDF page is one higher.'
+    note='The opening lecture follows the author’s defence script; its timestamps locate corresponding recorded passages. The discussions are edited from the recordings. Timestamps restart for recording 2. References use printed folios; the PDF page is two higher.'
     doc.add_paragraph(note,'Record');md.append('Asker Bryld Staunæs  \nKasernen, Lille Sal, Aarhus');md.append(note)
     md.append('[Opening remarks](#opening-remarks) · [Opening lecture](#opening-lecture) · [Jan Bäcklund](#discussion-with-jan-bäcklund) · [Sine Nørholm Just](#discussion-with-sine-nørholm-just) · [Jussi Parikka](#discussion-with-jussi-parikka) · [References](#references)')
     doc.add_paragraph('Recording 1','Heading 1');md.append('## Recording 1')
@@ -236,9 +237,9 @@ def build():
   md.append('[^ref'+str(i)+']: '+linked_md(text,span_fn)+extra)
  for name in ['Title','Subtitle','Heading 1','Heading 2','Speaker','Record']:
   doc.styles[name].font.color.rgb=RGBColor(0,0,0)
- doc.core_properties.author='Asker Bryld Staunæs';doc.core_properties.last_modified_by='Asker Bryld Staunæs';doc.core_properties.title=TITLE;doc.core_properties.subject='Public PhD defence, 21 September 2026; linked reading edition';doc.core_properties.modified=datetime(2026,10,21,0,0,tzinfo=timezone.utc)
+ doc.core_properties.author='Asker Bryld Staunæs';doc.core_properties.last_modified_by='Asker Bryld Staunæs';doc.core_properties.title=TITLE;doc.core_properties.subject='Public PhD defence, 21 September 2026; linked reading edition';doc.core_properties.modified=datetime(2026,12,5,0,0,tzinfo=timezone.utc)
  doc.save(ROOT/DOC);(ROOT/'transcript/defence-transcript.md').write_text('\n\n'.join(md)+'\n')
- navigation={'edition_date':DATE,'source_edition_commit':BASE,'source_docx_sha256':hashlib.sha256(original).hexdigest(),'source_timestamps':len(anchors),'speaker_turns':sum(e['type']=='speaker'for e in events),'omitted_interjections':[e['entry']['anchor']for e in events if e['type']=='omission'],'removed_repeated_speaker_labels':merged,'sentence_continuations_joined':joins,'anchors':anchors,'pdf':{'url':PDF,'printed_folio_offset':1},'articles':[{'number':n,'title':title,'authors':authors,'printed_pages':[first,last],'url':page_url(first)}for n,title,authors,first,last in ARTICLES],'passage_references':[{'number':i,'anchor':anchor,'reference':text,'printed_pages':pages}for i,(anchor,text,pages)in enumerate(NOTES,1)]}
+ navigation={'edition_date':DATE,'source_edition_commit':BASE,'source_docx_sha256':hashlib.sha256(original).hexdigest(),'source_timestamps':len(anchors),'speaker_turns':sum(e['type']=='speaker'for e in events),'omitted_interjections':[e['entry']['anchor']for e in events if e['type']=='omission'],'removed_repeated_speaker_labels':merged,'sentence_continuations_joined':joins,'anchors':anchors,'pdf':{'url':PDF,'printed_folio_offset':OFFSET},'articles':[{'number':n,'title':title,'authors':authors,'printed_pages':[first,last],'url':page_url(first)}for n,title,authors,first,last in ARTICLES],'passage_references':[{'number':i,'anchor':anchor,'reference':text,'printed_pages':pages}for i,(anchor,text,pages)in enumerate(NOTES,1)]}
  navigation['opening_lecture']={'basis':'authorial defence script','source':'defence/Syntheticism-Defence-21-September-2026.pptx','time_links':'corresponding recorded passages'}
  (ROOT/'transcript/navigation.json').write_text(json.dumps(navigation,ensure_ascii=False,indent=2)+'\n')
  print(json.dumps({k:navigation[k]for k in ['source_timestamps','speaker_turns','removed_repeated_speaker_labels','sentence_continuations_joined']},indent=2))

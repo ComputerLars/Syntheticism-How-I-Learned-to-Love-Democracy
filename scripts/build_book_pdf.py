@@ -21,7 +21,7 @@ def inline(el):
  return out
 imprint=[
  rich('Asker Bryld Staunæs. ',dict(t='italic',body=['Syntheticism: How I Learned to Love Democracy.'])),
- rich('Public PhD defence. Aarhus University, Kasernen, Lille Sal. 21 September 2026. Reading edition, October 2026.'),
+ rich('Public PhD defence. Aarhus University, Kasernen, Lille Sal. 21 September 2026. Reading edition, updated 5 December 2026.'),
  rich('Asker Bryld Staunæs’ own text is licensed under CC BY 4.0, except where another notice applies. Contributions by other speakers, photographs and third-party works retain their separate rights.'),
  rich('Typeset in Garamond and Consolas. A5. Typst.'),
  rich(link(SITE+'documentation/rights.md','Rights and reuse'),' · ',link(SITE+'dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf','Dissertation'))]
@@ -33,6 +33,7 @@ def figure(el,height=115,append=True):
  return b.image(im.get('src').split('?',1)[0],cap,url,height=height,append=append)
 if not json.loads((R/'metadata.json').read_text())['dissertation'].get('publicly_available',True):
  imprint[-1]=rich(link(SITE+'documentation/rights.md','Rights and reuse'))
+imprint.append(rich(link('https://doi.org/10.7146/au.694','Dissertation: Aarhus University / OpenBooks, 30 November 2026. DOI: 10.7146/au.694. ISBN: 978-87-7507-606-2.'),' The published dissertation is licensed under CC BY-NC-SA 4.0, with its stated exceptions.'))
 b.data['cover-image']=figure(tree.xpath('//figure[@class="opening-image"]')[0],62,append=False)
 backlinks={}
 reference_anchors={'ref'+str(p['number']):p['anchor']for p in json.loads((R/'transcript/navigation.json').read_text())['passage_references']}
@@ -77,7 +78,8 @@ for rec in data['recordings']:
 b.chapter('Colophon','colophon')
 b.p(rich(link(SITE+'defence/Syntheticism-Defence-21-September-2026.pptx','PowerPoint · 54 displayed states'),' · ',link(SITE+'defence/Syntheticism-Defence-21-September-2026.pdf','Slides as PDF')),'source',first=True)
 for p in tree.xpath('//footer[@class="colophon"]/p'):b.p(inline(p),'source'if p.get('class')=='metadata'else'body',first=True)
-b.p('Reading edition with the complete defence transcript, documentary photographs, 54 slide states and references. Timestamps restart for recording 2. Dissertation references use printed folios; the PDF viewer page is one higher.','source',first=True)
+b.p('Reading edition with the complete defence transcript, documentary photographs, 54 slide states and references. Timestamps restart for recording 2. Dissertation references use printed folios; the PDF viewer page is two higher.','source',first=True)
+b.p('Newspaper images follow the credits and reproduction notices in the OpenBooks dissertation, pp. 27, 31 and 209–210. AFP photograph: James Brooks, licensed through Ritzau Scanpix. The Kristeligt Dagblad excerpt is reproduced with permission of Kristeligt Dagblad and Jeppe Krogsgaard Christensen. The Guardian composite is reproduced for criticism and analysis.','source',first=True)
 b.p('Typeset in Garamond and Consolas. A5. Typst.','source',first=True)
 b.p(rich(link(SITE,SITE)),'source')
 print(json.dumps(b.build(R/'transcript/Syntheticism-Defence-Reading-Edition.pdf')))

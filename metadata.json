@@ -80,8 +80,8 @@
   },
   "dissertation": {
     "file": "dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf",
-    "pdf_pages": 336,
-    "printed_page_offset": 1,
+    "pdf_pages": 337,
+    "printed_page_offset": 2,
     "contents_pages": [
       3,
       4
@@ -94,10 +94,24 @@
       331,
       334
     ],
-    "read_url": null,
-    "edition_date": "2026-10-18",
-    "supplied_filename": "Afhandling.pdf",
-    "publicly_available": false
+    "read_url": "https://computerlars.github.io/Syntheticism-How-I-Learned-to-Love-Democracy/dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf",
+    "edition_date": "2026-11-30",
+    "publicly_available": true,
+    "publication_url": "https://openbooks.kb.dk/au/catalog/book/694",
+    "doi": "10.7146/au.694",
+    "doi_url": "https://doi.org/10.7146/au.694",
+    "isbn": "978-87-7507-606-2",
+    "publisher": "Aarhus University",
+    "publication_date": "2026-11-30",
+    "download_source": "https://openbooks.kb.dk/au/catalog/download/694/585/2876",
+    "downloaded_on": "2026-12-05",
+    "sha256": "b4807038e03deee13394934c6ee8c74c0c82745424ef0f2e57832cc5e58ad446",
+    "license": "CC-BY-NC-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_exceptions": [
+      "Article 3, reproduced with permission from Routledge",
+      "Images reproduced under separate licences"
+    ]
   },
   "slides": {
     "file": "defence/Syntheticism-Defence-21-September-2026.pptx",
@@ -112,7 +126,7 @@
     "docx": "transcript/Syntheticism-Defence-21-September-2026-Reading-Edition.docx",
     "markdown": "transcript/defence-transcript.md",
     "edition": "Author-edited reading edition with linked references",
-    "edition_date": "2026-10-19",
+    "edition_date": "2026-12-05",
     "speakers": [
       "Asker Bryld Staunæs",
       "Jan Bäcklund",
@@ -133,7 +147,7 @@
     "copyright": "© 2026 Asker Bryld Staunæs",
     "license": "CC-BY-4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
-    "scope": "Original text controlled by Asker Bryld Staunæs; published papers, co-authored contributions, third-party material and other speakers retain existing rights.",
+    "scope": "Original repository documentation and the author’s own lecture text and defence transcript contributions. The OpenBooks dissertation PDF has its own CC BY-NC-SA 4.0 notice and exceptions; co-authored, published and third-party material retains separate rights.",
     "notice": "documentation/rights.md",
     "date": "2026-10-17"
   },

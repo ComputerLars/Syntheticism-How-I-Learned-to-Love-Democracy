@@ -1,19 +1,45 @@
 {
-  "date": "2026-10-30",
-  "dissertation_pdf_distributed": false,
-  "omitted_images": [
+  "date": "2026-12-05",
+  "dissertation_pdf_distributed": true,
+  "publication": {
+    "doi": "10.7146/au.694",
+    "url": "https://openbooks.kb.dk/au/catalog/book/694",
+    "published": "2026-11-30",
+    "license": "CC-BY-NC-SA-4.0"
+  },
+  "omitted_images": [],
+  "image_reproduction_notices": [
     {
       "slides": [
         25
       ],
-      "source": "Kristeligt Dagblad"
+      "printed_source_pages": [
+        31
+      ],
+      "notice": "Photograph: James Brooks/AFP, licensed through Ritzau Scanpix. Article excerpt reproduced with permission of Kristeligt Dagblad and Jeppe Krogsgaard Christensen."
+    },
+    {
+      "slides": [
+        26,
+        27
+      ],
+      "printed_source_pages": [
+        31
+      ],
+      "notice": "Photograph: James Brooks/AFP, licensed through Ritzau Scanpix."
     },
     {
       "slides": [
         28,
         29
       ],
-      "source": "The Guardian"
+      "printed_source_pages": [
+        27,
+        207,
+        209,
+        210
+      ],
+      "notice": "Composite credited to AFP/Getty/AP. AFP photograph by James Brooks, licensed through Ritzau Scanpix. Composite reproduced for purposes of criticism and analysis (Directive 2001/29/EC, Art. 5(3)(d))."
     }
   ]
 }
