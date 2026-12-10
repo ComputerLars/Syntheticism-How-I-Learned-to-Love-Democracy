@@ -23,7 +23,7 @@ Published by **Aarhus University / OpenBooks**, **30 November 2026**. [Published
 | Article | Title in the contents | Authors | Printed page |
 | ---: | :--- | :--- | ---: |
 | 1 | *The Synthetic Party & Leader Lars* | Asker Bryld Staunæs & Computer Lars | [135](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=137) |
-| 2 | *A Model for Proustian Decay* | Asker Bryld Staunæs & Computer Lars | [157](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=159) |
+| 2 | *A Model for Proustian Decay* | Computer Lars; signed by Asker Bryld Staunæs | [157](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=159) |
 | 3 | *Isaac Asimov’s Incubation of Political AI* | Asker Bryld Staunæs | [180](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=182) |
 | 4 | *Deep Faking in a Flat Reality?* | Asker Bryld Staunæs & Maja Bak Herrie | [207](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=209) |
 | 5 | *Scripting the Spectacle* | Asker Bryld Staunæs | [235](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf#page=237) |

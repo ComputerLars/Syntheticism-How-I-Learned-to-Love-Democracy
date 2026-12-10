@@ -41,7 +41,7 @@ Printed folios, transcribed from the contents on pp. 3–4 of the dissertation.
 | Article | Title in the contents | Authors | Printed page |
 | ---: | :--- | :--- | ---: |
 | 1 | *The Synthetic Party & Leader Lars* | Asker Bryld Staunæs & Computer Lars | 135 |
-| 2 | *A Model for Proustian Decay* | Asker Bryld Staunæs & Computer Lars | 157 |
+| 2 | *A Model for Proustian Decay* | Computer Lars; signed by Asker Bryld Staunæs | 157 |
 | 3 | *Isaac Asimov’s Incubation of Political AI* | Asker Bryld Staunæs | 180 |
 | 4 | *Deep Faking in a Flat Reality?* | Asker Bryld Staunæs & Maja Bak Herrie | 207 |
 | 5 | *Scripting the Spectacle* | Asker Bryld Staunæs | 235 |

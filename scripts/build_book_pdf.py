@@ -21,7 +21,7 @@ def inline(el):
  return out
 imprint=[
  rich('Asker Bryld Staunæs. ',dict(t='italic',body=['Syntheticism: How I Learned to Love Democracy.'])),
- rich('Public PhD defence. Aarhus University, Kasernen, Lille Sal. 21 September 2026. Reading edition, updated 5 December 2026.'),
+ rich('Public PhD defence. Aarhus University, Kasernen, Lille Sal. 21 September 2026. Reading edition, updated 9 December 2026.'),
  rich('Asker Bryld Staunæs’ own text is licensed under CC BY 4.0, except where another notice applies. Contributions by other speakers, photographs and third-party works retain their separate rights.'),
  rich('Typeset in Garamond and Consolas. A5. Typst.'),
  rich(link(SITE+'documentation/rights.md','Rights and reuse'),' · ',link(SITE+'dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf','Dissertation'))]

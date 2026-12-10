@@ -1,5 +1,5 @@
 {
-  "edition_date": "2026-12-05",
+  "edition_date": "2026-12-09",
   "source_edition_commit": "8f1a8ed61664f3ce379f77b01353d3bcef12375a",
   "source_docx_sha256": "df79cca2a28d1dd48d83c5acef98df20afa0bedbe24e614667bfff948eb694d6",
   "source_timestamps": 202,
@@ -1443,7 +1443,7 @@
     {
       "number": 2,
       "title": "A Model for Proustian Decay: Estimating the Value of Intelligence in the Age of Unreason",
-      "authors": "Asker Bryld Staunæs & Computer Lars",
+      "authors": "Computer Lars",
       "printed_pages": [
         157,
         177
@@ -1533,7 +1533,7 @@
     {
       "number": 4,
       "anchor": "r1-003004",
-      "reference": "Proust book photograph and permutation: Figure N.4, p. 31; analysis and photographed order, pp. 32–35.",
+      "reference": "Proust book photograph and permutation: Figure N.4, p. 31; analysis and photographed order, pp. 32–35. Photograph: James Brooks/AFP, licensed through Ritzau Scanpix. The Kristeligt Dagblad excerpt is reproduced with permission of the newspaper and Jeppe Krogsgaard Christensen.",
       "printed_pages": [
         31,
         32,
@@ -1543,12 +1543,15 @@
     {
       "number": 5,
       "anchor": "r1-003129",
-      "reference": "Guardian composite: Figure N.3, p. 27; synthesis discussion, pp. 28–29. The complete article is Article 4, pp. 207–233.",
+      "reference": "Guardian composite: Figure N.3, p. 27; synthesis discussion, pp. 28–29. The complete article is Article 4, pp. 207–233. The OpenBooks edition distinguishes the composite’s reproduction for criticism and analysis from the AFP photograph by James Brooks, licensed through Ritzau Scanpix (pp. 207, 209–212).",
       "printed_pages": [
         27,
         28,
         29,
-        207
+        207,
+        209,
+        210,
+        212
       ]
     },
     {
@@ -1672,6 +1675,14 @@
       "anchor": "r2-000834",
       "reference": "Joë Bousquet (1897–1950), a French poet, is discussed in Gilles Deleuze, The Logic of Sense, “Twenty-First Series of the Event”, pp. 148–153, especially p. 148. Translated by Mark Lester with Charles Stivale; edited by Constantin V. Boundas. New York: Columbia University Press, 1990. Deleuze quotes Bousquet: “My wound existed before me, I was born to embody it.”",
       "printed_pages": []
+    },
+    {
+      "number": 21,
+      "anchor": "r1-003730",
+      "reference": "Joseph Beuys and collaborators, Deutsche Studentenpartei, Düsseldorf, 1967: Figure III.2, p. 88. The OpenBooks edition credits the photograph to Ute Klophaus; the earlier attribution to Johannes Stüttgen is superseded.",
+      "printed_pages": [
+        88
+      ]
     }
   ],
   "opening_lecture": {

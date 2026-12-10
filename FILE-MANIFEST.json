@@ -28,8 +28,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 31852,
-      "sha256": "2ee25447d80a9917653808a7a58923a2176dc7760680f167248578e47ffab3b2"
+      "bytes": 31861,
+      "sha256": "c0b8a0ed2ba8fc2bf10870b9c0d6a48dde7fe1623151f38edbd4d4a3fc33ef2e"
     },
     {
       "path": "assets/defence-poster.jpg",
@@ -435,13 +435,13 @@
     },
     {
       "path": "documentation/article-publications.json",
-      "bytes": 972,
-      "sha256": "5d75e81b2e5b2405e4153df84d54f2dde8547315095166d2535df4f3f5cb0b09"
+      "bytes": 1236,
+      "sha256": "b8cfc890e78f3de6cf9d1fa438c398fc2af1f123a46204455ec568cfaebea545"
     },
     {
       "path": "documentation/contents.md",
-      "bytes": 2761,
-      "sha256": "6121e13295957c08733697e4f87791e714e461ed951e4beddc10298ac1bf4c74"
+      "bytes": 2770,
+      "sha256": "8171441fcdb8c5e1647a176e9b776cf68e14790818f43c59ddbda303bd2779d5"
     },
     {
       "path": "documentation/defence-event.md",
@@ -475,8 +475,8 @@
     },
     {
       "path": "documentation/transcript-editorial.md",
-      "bytes": 2134,
-      "sha256": "a97f6e4b7a23a105af78c71343ff5e32b2257d5b519e173e91c8047af19ad681"
+      "bytes": 2697,
+      "sha256": "3322e1935e0cb068192d6819c04753253b04f0b37466cbfedd7dfdf556d03c89"
     },
     {
       "path": "documentation/typography.md",
@@ -485,13 +485,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 239944,
-      "sha256": "820cce93f4153a5ec8e53acd7e028fb8707ea8c199bd04359dd4ccbd09b1ac9b"
+      "bytes": 241266,
+      "sha256": "70bb5890ca5de120d5eb881b1fb8708107ca13cf3161c62c2b11622bab605b54"
     },
     {
       "path": "metadata.json",
       "bytes": 6046,
-      "sha256": "5173d59805200837c852a84c0c638a9cadfa622fc507b39bd54619493fc11f98"
+      "sha256": "3a11edcde38b1059da7267aa3926dc926e4d3b11578f701be02bdf765384da48"
     },
     {
       "path": "scripts/README.md",
@@ -506,7 +506,7 @@
     {
       "path": "scripts/build_book_pdf.py",
       "bytes": 6569,
-      "sha256": "811bbed1bc72de1de92f633c1586cb0e77eaecdaf68a43ec627dbd73e959d929"
+      "sha256": "fa5315a63873fdadbb8a837167b59b0f2800c22b80d51b8f17c77ce5d021039b"
     },
     {
       "path": "scripts/build_defence_page.py",
@@ -525,8 +525,8 @@
     },
     {
       "path": "scripts/edit_transcript.py",
-      "bytes": 18248,
-      "sha256": "184b613dd094eb77f2480bf9a555a95c2ecea05d502858e8dd08b461a39ce38e"
+      "bytes": 18914,
+      "sha256": "5711f27b733ad276523fc7d3e3e456e8fd10bdbc6aef03566d475ce6052ae93a"
     },
     {
       "path": "scripts/lecture_layout.py",
@@ -561,24 +561,24 @@
     {
       "path": "transcript/Syntheticism-Defence-21-September-2026-Reading-Edition.docx",
       "description": "Author-edited reading edition with linked article and passage references",
-      "date": "2026-12-05",
-      "bytes": 76948,
-      "sha256": "a09f7070e642a46ff4b54a59d91c1658b786e83d5cbd0c95c912987099b7edda"
+      "date": "2026-12-09",
+      "bytes": 77392,
+      "sha256": "2c439f909fa3f7315d57f1d85c986d9c3d3f72cec91a7f13a0ba5bb1c214be2a"
     },
     {
       "path": "transcript/Syntheticism-Defence-Reading-Edition.pdf",
-      "bytes": 10848577,
-      "sha256": "5ec85704bf7c94c6e8b4682ff6bd184c566943ac8d58cdc3ef9bab77d9de5c5c"
+      "bytes": 10852211,
+      "sha256": "987d6cd998d604e93684ad016fc1fd8a19ad1314150320f034f7cec8de3a5907"
     },
     {
       "path": "transcript/defence-transcript.md",
-      "bytes": 134286,
-      "sha256": "2b22b12716ebb360ec490d41d120bbbbe583d49f2ae2f02550ea46d3406f8566"
+      "bytes": 135490,
+      "sha256": "6626aadf17b2b730fd84c904a84f557f9c1b20f9e0a5f77e1d30f317ffec6169"
     },
     {
       "path": "transcript/navigation.json",
-      "bytes": 38282,
-      "sha256": "4ed5663b31b5dbc54eb39dc1ef36f1628b2dc48a979d8cb6fc27d5214fb14cfa"
+      "bytes": 39011,
+      "sha256": "82544d3986732261e255a2206fa318a4d9aad82f4eaa9846768f397c95d15529"
     }
   ]
 }

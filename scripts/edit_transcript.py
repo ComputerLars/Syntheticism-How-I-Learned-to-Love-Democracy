@@ -19,11 +19,11 @@ BASE='8f1a8ed61664f3ce379f77b01353d3bcef12375a'
 DOC='transcript/Syntheticism-Defence-21-September-2026-Reading-Edition.docx'
 TITLE='Syntheticism: How I Learned to Love Democracy'
 PDF='https://computerlars.github.io/Syntheticism-How-I-Learned-to-Love-Democracy/dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf'
-DATE='2026-12-05'
+DATE='2026-12-09'
 OFFSET=json.loads((ROOT/'metadata.json').read_text())['dissertation']['printed_page_offset']
 ARTICLES=[
  (1,'The Synthetic Party & Leader Lars: On Algorithmic Representation within Political Democracy','Asker Bryld Staunæs & Computer Lars',135,155),
- (2,'A Model for Proustian Decay: Estimating the Value of Intelligence in the Age of Unreason','Asker Bryld Staunæs & Computer Lars',157,177),
+ (2,'A Model for Proustian Decay: Estimating the Value of Intelligence in the Age of Unreason','Computer Lars',157,177),
  (3,'Isaac Asimov’s Incubation of Political AI: An Immanent Critique?','Asker Bryld Staunæs',180,205),
  (4,'Deep Faking in a Flat Reality?','Asker Bryld Staunæs & Maja Bak Herrie',207,233),
  (5,'Scripting the Spectacle: A Theory Tragedy','Asker Bryld Staunæs',235,265),
@@ -37,8 +37,8 @@ NOTES=[
  ('r1-002322','Geometry of the dissertation: Figure N.1, p. 14; directional variations, pp. 15–16.',[14,15,16]),
  ('r1-002821','Article 1: emotion analysis, figure and discussion, pp. 138–139.',[138,139]),
  ('r1-002909','Article 2: Proust quotation, p. 160; Figure 2.2, p. 161.',[160,161]),
- ('r1-003004','Proust book photograph and permutation: Figure N.4, p. 31; analysis and photographed order, pp. 32–35.',[31,32,35]),
- ('r1-003129','Guardian composite: Figure N.3, p. 27; synthesis discussion, pp. 28–29. The complete article is Article 4, pp. 207–233.',[27,28,29,207]),
+ ('r1-003004','Proust book photograph and permutation: Figure N.4, p. 31; analysis and photographed order, pp. 32–35. Photograph: James Brooks/AFP, licensed through Ritzau Scanpix. The Kristeligt Dagblad excerpt is reproduced with permission of the newspaper and Jeppe Krogsgaard Christensen.',[31,32,35]),
+ ('r1-003129','Guardian composite: Figure N.3, p. 27; synthesis discussion, pp. 28–29. The complete article is Article 4, pp. 207–233. The OpenBooks edition distinguishes the composite’s reproduction for criticism and analysis from the AFP photograph by James Brooks, licensed through Ritzau Scanpix (pp. 207, 209–212).',[27,28,29,207,209,210,212]),
  ('r1-003624','Wiktoria–Lars exchange, pp. 106–107; social and technosocial sculpture, pp. 86–94.',[106,107,86,94]),
  ('r1-004213','Synthetic Summit Simulator and proposed Synthetic Chamber: Article 6, pp. 268–294; constitutional workflow and uptake, pp. 279–285.',[268,279,285]),
  ('r1-004021','Opening formulation of democracy’s disproportion: printed p. 6.',[6]),
@@ -58,6 +58,7 @@ WEB_SOURCES={
  'r2-000834':('Joë Bousquet (1897–1950), a French poet, is discussed in Gilles Deleuze, The Logic of Sense, “Twenty-First Series of the Event”, pp. 148–153, especially p. 148. Translated by Mark Lester with Charles Stivale; edited by Constantin V. Boundas. New York: Columbia University Press, 1990. Deleuze quotes Bousquet: “My wound existed before me, I was born to embody it.”','https://archive.org/details/logicofsense0000dele/page/148/mode/2up'),
 }
 NOTES += [(anchor,text,[]) for anchor,(text,url) in WEB_SOURCES.items()]
+NOTES += [('r1-003730','Joseph Beuys and collaborators, Deutsche Studentenpartei, Düsseldorf, 1967: Figure III.2, p. 88. The OpenBooks edition credits the photograph to Ute Klophaus; the earlier attribution to Johannes Stüttgen is superseded.',[88])]
 NOTE_MAP={key:(i,text,pages)for i,(key,text,pages)in enumerate(NOTES,1)}
 
 def source(path):
@@ -218,7 +219,7 @@ def build():
    md.append(''.join(pieces))
  assert re.sub(r'\s+',' ',' '.join(expected)).strip()==re.sub(r'\s+',' ',' '.join(spoken)).strip()
  doc.add_paragraph('References','Heading 1');md.append('## References')
- intro='Article, figure and passage references to the dissertation and related works.'
+ intro='Article, figure and passage references follow the published OpenBooks edition (Aarhus University, 30 November 2026; DOI: 10.7146/au.694).'
  doc.add_paragraph(intro);md.append(intro)
  doc.add_paragraph('Articles','Heading 2');md.append('### Articles')
  for n,title,authors,first,last in ARTICLES:
@@ -237,7 +238,7 @@ def build():
   md.append('[^ref'+str(i)+']: '+linked_md(text,span_fn)+extra)
  for name in ['Title','Subtitle','Heading 1','Heading 2','Speaker','Record']:
   doc.styles[name].font.color.rgb=RGBColor(0,0,0)
- doc.core_properties.author='Asker Bryld Staunæs';doc.core_properties.last_modified_by='Asker Bryld Staunæs';doc.core_properties.title=TITLE;doc.core_properties.subject='Public PhD defence, 21 September 2026; linked reading edition';doc.core_properties.modified=datetime(2026,12,5,0,0,tzinfo=timezone.utc)
+ doc.core_properties.author='Asker Bryld Staunæs';doc.core_properties.last_modified_by='Asker Bryld Staunæs';doc.core_properties.title=TITLE;doc.core_properties.subject='Public PhD defence, 21 September 2026; linked reading edition';doc.core_properties.modified=datetime(2026,12,9,0,0,tzinfo=timezone.utc)
  doc.save(ROOT/DOC);(ROOT/'transcript/defence-transcript.md').write_text('\n\n'.join(md)+'\n')
  navigation={'edition_date':DATE,'source_edition_commit':BASE,'source_docx_sha256':hashlib.sha256(original).hexdigest(),'source_timestamps':len(anchors),'speaker_turns':sum(e['type']=='speaker'for e in events),'omitted_interjections':[e['entry']['anchor']for e in events if e['type']=='omission'],'removed_repeated_speaker_labels':merged,'sentence_continuations_joined':joins,'anchors':anchors,'pdf':{'url':PDF,'printed_folio_offset':OFFSET},'articles':[{'number':n,'title':title,'authors':authors,'printed_pages':[first,last],'url':page_url(first)}for n,title,authors,first,last in ARTICLES],'passage_references':[{'number':i,'anchor':anchor,'reference':text,'printed_pages':pages}for i,(anchor,text,pages)in enumerate(NOTES,1)]}
  navigation['opening_lecture']={'basis':'authorial defence script','source':'defence/Syntheticism-Defence-21-September-2026.pptx','time_links':'corresponding recorded passages'}
