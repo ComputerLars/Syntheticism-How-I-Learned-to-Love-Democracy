@@ -10,6 +10,8 @@ The published dissertation, slides and reading transcript of the public PhD defe
 
 Published by **Aarhus University / OpenBooks**, **30 November 2026**. [Published edition](https://doi.org/10.7146/au.694) · DOI **10.7146/au.694** · ISBN **978-87-7507-606-2**.
 
+The repository PDF includes an author-authorised correction on printed p. 78: “Nathan Schneier and Bruce Sanders” has been corrected to “Bruce Schneier and Nathan Sanders” (10 December 2026). The OpenBooks publication and DOI remain the source of the edition.
+
 ## Chapter overview
 
 | Part | Extended synthesis | Printed page |
@@ -38,7 +40,7 @@ Appendices begin on p. **326**; the English abstract occupies pp. **327–330**,
 
 | Material | File |
 | :--- | :--- |
-| Published dissertation, PDF | [Read or download](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf) · [OpenBooks edition](https://doi.org/10.7146/au.694) |
+| Dissertation, PDF with corrected names | [Read or download](dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf) · [OpenBooks edition](https://doi.org/10.7146/au.694) |
 | Defence book, PDF | [Transcript, photographs, slides and references](transcript/Syntheticism-Defence-Reading-Edition.pdf) |
 | Defence slides, 21 September 2026, including the speaker notes used on the day | [PowerPoint](defence/Syntheticism-Defence-21-September-2026.pptx) |
 | Recordings of the defence | [Video and audio](https://github.com/ComputerLars/Syntheticism-How-I-Learned-to-Love-Democracy/releases/tag/defence-recordings-20260921) |

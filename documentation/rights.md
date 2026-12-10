@@ -4,7 +4,7 @@ Copyright © 2026 Asker Bryld Staunæs.
 
 ## Published dissertation
 
-The dissertation PDF is the unchanged edition published by Aarhus University / OpenBooks on 30 November 2026. DOI: [10.7146/au.694](https://doi.org/10.7146/au.694). ISBN: 978-87-7507-606-2.
+The dissertation PDF is based on the edition published by Aarhus University / OpenBooks on 30 November 2026. The repository copy includes an author-authorised correction made on 10 December 2026: on printed p. 78, “Nathan Schneier and Bruce Sanders” has been corrected to “Bruce Schneier and Nathan Sanders”. All other page content is unchanged. DOI: [10.7146/au.694](https://doi.org/10.7146/au.694). ISBN: 978-87-7507-606-2.
 
 Its colophon specifies **Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International (CC BY-NC-SA 4.0)** for rights held by the author. Article 3, “Isaac Asimov’s Incubation of Political AI: An Immanent Critique?”, is reproduced with permission from Routledge and is excluded from that licence, as are images reproduced under separate licences. The PDF’s own notices govern its reuse.
 

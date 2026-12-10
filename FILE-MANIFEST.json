@@ -28,8 +28,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 31861,
-      "sha256": "c0b8a0ed2ba8fc2bf10870b9c0d6a48dde7fe1623151f38edbd4d4a3fc33ef2e"
+      "bytes": 32141,
+      "sha256": "316cf07b0edebc75be6f078e55159f649250b783a6f4751dde877a157442aacb"
     },
     {
       "path": "assets/defence-poster.jpg",
@@ -430,8 +430,8 @@
     },
     {
       "path": "dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf",
-      "bytes": 10553407,
-      "sha256": "b4807038e03deee13394934c6ee8c74c0c82745424ef0f2e57832cc5e58ad446"
+      "bytes": 10571206,
+      "sha256": "464809da28582c1415f15567e6058c5b63ccd1dd65f839c0b52fb382d30ae72d"
     },
     {
       "path": "documentation/article-publications.json",
@@ -460,8 +460,8 @@
     },
     {
       "path": "documentation/rights.md",
-      "bytes": 2920,
-      "sha256": "4a3a7cd8182822f8932742a104d65778d7debb9af8599678ac958d4ccf2020ed"
+      "bytes": 3164,
+      "sha256": "632d5aba972553e918417a163094111562f1ca4def6ea013b4900b62417fc88d"
     },
     {
       "path": "documentation/slide-posters.json",
@@ -485,13 +485,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 241266,
-      "sha256": "70bb5890ca5de120d5eb881b1fb8708107ca13cf3161c62c2b11622bab605b54"
+      "bytes": 241343,
+      "sha256": "f7cca0d35d6a85d2b5a1ce76e3ea8185a4791ee3e7404b772cdc6ddd2ca1ab14"
     },
     {
       "path": "metadata.json",
-      "bytes": 6046,
-      "sha256": "3a11edcde38b1059da7267aa3926dc926e4d3b11578f701be02bdf765384da48"
+      "bytes": 6416,
+      "sha256": "93178b24871fb26b183e13e7f4b5ba6b7d95fd9208bd60314458103eb019ece4"
     },
     {
       "path": "scripts/README.md",
@@ -510,8 +510,8 @@
     },
     {
       "path": "scripts/build_defence_page.py",
-      "bytes": 14133,
-      "sha256": "f9eeb4b0e3af08276803ff8c2fd640cd54117d6385fbbbccf48bb153e7e44d93"
+      "bytes": 14210,
+      "sha256": "a1c8364c2f2a05967af3bdd2c016edb98b84a601fca73e14395674a77de87bcd"
     },
     {
       "path": "scripts/build_slide_posters.py",
@@ -520,8 +520,13 @@
     },
     {
       "path": "scripts/check_transcript.py",
-      "bytes": 6745,
-      "sha256": "94c3097564bfceb4659abd6e1bb40659f4db35ae6c445da77772c82d053cb847"
+      "bytes": 6964,
+      "sha256": "fde87cf1b56aea2a6ec39c3f87e4962758a448f33de2d6274c23bc04eee17397"
+    },
+    {
+      "path": "scripts/correct_dissertation_names.py",
+      "bytes": 3510,
+      "sha256": "178f4267d101a8061b94bb1dfd4e84cd79ba12ee13883a424c491aa8974c9ed0"
     },
     {
       "path": "scripts/edit_transcript.py",

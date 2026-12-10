@@ -66,6 +66,9 @@ def check():
  urls=re.findall(r'https://computerlars\.github\.io/Syntheticism-How-I-Learned-to-Love-Democracy/dissertation/[^\s)]+#page=(\d+)',text);assert all(1<=int(n)<=337 for n in urls)
  meta=json.loads((ROOT/'metadata.json').read_text())['dissertation'];offset=meta['printed_page_offset']
  pdf=PdfReader(ROOT/'dissertation/Syntheticism-How-I-Learned-to-Love-Democracy.pdf');assert len(pdf.pages)==meta['pdf_pages']
+ if meta.get('local_corrections'):
+  corrected=norm(pdf.pages[79].extract_text());assert 'Bruce Schneier and Nathan Sanders' in corrected
+  assert 'Nathan Schneier' not in corrected and 'Bruce Sanders' not in corrected
  for a in nav['articles']:
   page=a['printed_pages'][0];plain=norm(pdf.pages[page+offset-1].extract_text());assert f'Article {a["number"]}.'in plain
   if nav['pdf']['url']:assert a['url'].endswith('#page='+str(page+offset))

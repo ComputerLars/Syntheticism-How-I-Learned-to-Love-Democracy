@@ -105,12 +105,23 @@
     "publication_date": "2026-11-30",
     "download_source": "https://openbooks.kb.dk/au/catalog/download/694/585/2876",
     "downloaded_on": "2026-12-05",
-    "sha256": "b4807038e03deee13394934c6ee8c74c0c82745424ef0f2e57832cc5e58ad446",
+    "sha256": "464809da28582c1415f15567e6058c5b63ccd1dd65f839c0b52fb382d30ae72d",
     "license": "CC-BY-NC-SA-4.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
     "license_exceptions": [
       "Article 3, reproduced with permission from Routledge",
       "Images reproduced under separate licences"
+    ],
+    "source_sha256": "b4807038e03deee13394934c6ee8c74c0c82745424ef0f2e57832cc5e58ad446",
+    "local_revision_date": "2026-12-10",
+    "local_corrections": [
+      {
+        "date": "2026-12-10",
+        "printed_page": 78,
+        "pdf_page": 80,
+        "before": "Nathan Schneier and Bruce Sanders",
+        "after": "Bruce Schneier and Nathan Sanders"
+      }
     ]
   },
   "slides": {
